@@ -1,0 +1,33 @@
+
+/*
+
+# Track only the Unity project folders needed for version control
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# Keep this ignore file
+!.gitignore
+
+# --- Optional: OS / editor noise (anywhere in the repo) ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- Unity generated / local (explicit, in case paths change) ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.apk
+*.aab
+*.unitypackage
+*.app
+*_BurstDebugInformation_DoNotShip/
